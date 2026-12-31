@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Currency Plus</string>
+    <string name="version_label">Version %1$s</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_menu_content_desc">Open navigation menu</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_favorites">Favorite Currencies</string>
+    <string name="nav_history">Conversion History</string>
+    <string name="nav_language">App Language</string>
+    <string name="nav_theme">App Theme</string>
+    <string name="nav_precision">Decimal Precision</string>
+    <string name="nav_refresh_interval">Exchange Rate Refresh</string>
+    <string name="nav_time_format">Time Format</string>
+    <string name="nav_share_app">Share Application</string>
+    <string name="nav_about">About Application</string>
+    <string name="navigate_back">Back</string>
+
+    <!-- Converter -->
+    <string name="from_label">From</string>
+    <string name="to_label">To</string>
+    <string name="refresh_rate">Refresh exchange rate</string>
+    <string name="swap_currencies">Swap currencies</string>
+    <string name="copy_result">Copy</string>
+    <string name="share_result">Share</string>
+    <string name="save_conversion">Save</string>
+    <string name="copied_to_clipboard">Conversion copied to clipboard</string>
+    <string name="saved_to_history">Conversion saved to history</string>
+    <string name="already_in_history">This conversion is already saved</string>
+    <string name="current_rate_label">Rate</string>
+    <string name="inverse_rate_label">Inverse</string>
+    <string name="last_refresh_label">Last refresh</string>
+    <string name="market_timestamp_label">Market time</string>
+    <string name="not_available_yet">—</string>
+    <string name="same_currency_notice">Source and destination currencies are identical (1:1).</string>
+    <string name="invalid_amount_error">Enter a valid numeric amount.</string>
+    <string name="amount_too_large_error">Amount exceeds the maximum supported value.</string>
+    <string name="zero_amount_notice">Enter an amount greater than 0 to convert.</string>
+
+    <!-- Status Badges -->
+    <string name="badge_offline">Offline Mode</string>
+    <string name="badge_delayed">Delayed Quote</string>
+    <string name="badge_provider_limit">Data Access Limited</string>
+
+    <!-- Chart -->
+    <string name="chart_title">Historical Exchange Rate</string>
+    <string name="period_7d">7 Days</string>
+    <string name="period_1m">1 Month</string>
+    <string name="period_3m">3 Months</string>
+    <string name="period_1y">1 Year</string>
+    <string name="stat_high">High</string>
+    <string name="stat_low">Low</string>
+    <string name="stat_average">Average</string>
+    <string name="stat_change">Change</string>
+    <string name="chart_no_data">No historical market data available for this period yet.</string>
+    <string name="chart_no_data_sub">Currency Plus never generates artificial or estimated prices.</string>
+    <string name="chart_touch_hint">Touch or drag along the chart to inspect exact dates and rates.</string>
+    <string name="market_closed_note">Market closures and weekends are skipped automatically.</string>
+
+    <!-- Currency Picker -->
+    <string name="select_source_currency">Select Source Currency</string>
+    <string name="select_destination_currency">Select Destination Currency</string>
+    <string name="search_currency_hint">Search by name (AR/EN) or ISO code</string>
+    <string name="section_favorites">Favorites</string>
+    <string name="section_all_currencies">All Currencies</string>
+    <string name="no_currencies_found">No currencies match your search.</string>
+    <string name="toggle_favorite">Toggle favorite</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_empty_title">No favorite currencies yet</string>
+    <string name="favorites_empty_subtitle">Add currencies from the currency picker for quick access.</string>
+    <string name="use_as_source">From</string>
+    <string name="use_as_destination">To</string>
+    <string name="remove_favorite">Remove</string>
+
+    <!-- History Screen -->
+    <string name="history_empty_title">No saved conversions</string>
+    <string name="history_empty_subtitle">Save, copy, or share a conversion to keep it here.</string>
+    <string name="clear_all">Clear All</string>
+    <string name="clear_history_title">Clear Conversion History?</string>
+    <string name="clear_history_message">This will permanently remove all locally saved conversion records.</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete_item">Delete</string>
+    <string name="history_rate_prefix">Rate:</string>
+
+    <!-- Settings Dialogs -->
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="theme_dark">Dark Mode</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_system">System Default</string>
+    <string name="precision_subtitle">Choose between 2 and 6 decimal digits.</string>
+    <string name="precision_option">%1$d digits</string>
+    <string name="refresh_5m">Every 5 minutes</string>
+    <string name="refresh_10m">Every 10 minutes</string>
+    <string name="refresh_manual">Manual refresh only</string>
+    <string name="refresh_note">Updates run only while the app is active. Market publishers may update quotes less frequently.</string>
+    <string name="time_12h">12-hour format (AM/PM)</string>
+    <string name="time_24h">24-hour format</string>
+    <string name="close">Close</string>
+
+    <!-- Provider & Error Messages -->
+    <string name="error_no_internet">No internet connection. Showing cached rates if available.</string>
+    <string name="error_provider_unavailable">Exchange rate provider is currently unavailable.</string>
+    <string name="error_rate_limit">Rate limit reached. Please wait before refreshing again.</string>
+    <string name="error_unsupported_currency">The selected currency pair is not supported by the current provider.</string>
+    <string name="error_timeout">Network request timed out. Previous valid data is preserved.</string>
+    <string name="error_yahoo_authorization">Official free Yahoo Finance API access is not available for public redistribution. Configure an authorized provider endpoint or license before live fetching is enabled. No fake rates are displayed.</string>
+    <string name="no_cached_rates">No cached exchange rates are stored yet.</string>
+    <string name="data_source_label">Data Source</string>
+    <string name="data_source_value">Yahoo Finance (Authorized Access Required)</string>
+
+    <!-- Share -->
+    <string name="share_app_text">Check out Currency Plus — %1$s</string>
+    <string name="share_app_with_link">Check out Currency Plus — %1$s\n%2$s</string>
+    <string name="share_conversion_format">%1$s %2$s = %3$s %4$s\nRate: 1 %2$s = %5$s %4$s\n(%6$s)</string>
+    <string name="share_chooser_title">Share via</string>
+
+    <!-- About Screen -->
+    <string name="about_description">Currency Plus is a modern and professional currency converter designed to provide convenient access to international exchange rates and interactive historical market charts. The application combines a luxurious design with accurate calculations, simplicity, performance and offline functionality.</string>
+    <string name="about_disclaimer_title">Financial Disclaimer</string>
+    <string name="about_disclaimer_body">Exchange rates are provided for informational purposes only. Market quotes may be delayed. Actual bank and exchange-office rates may differ.</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy_body">• No user registration\n• No personal data collection\n• No advertising trackers\n• No analytics services\n• Preferences and history are stored locally on your device\n• Network connections are used only to retrieve exchange rate and historical market data</string>
+
+    <!-- Currency Names (English) -->
+    <string name="currency_USD">US Dollar</string>
+    <string name="currency_ILS">Israeli New Shekel</string>
+    <string name="currency_EUR">Euro</string>
+    <string name="currency_JOD">Jordanian Dinar</string>
+    <string name="currency_CNY">Chinese Yuan</string>
+    <string name="currency_GBP">British Pound</string>
+    <string name="currency_EGP">Egyptian Pound</string>
+    <string name="currency_SAR">Saudi Riyal</string>
+    <string name="currency_AED">UAE Dirham</string>
+    <string name="currency_TRY">Turkish Lira</string>
+    <string name="currency_CHF">Swiss Franc</string>
+    <string name="currency_CAD">Canadian Dollar</string>
+    <string name="currency_AUD">Australian Dollar</string>
+    <string name="currency_JPY">Japanese Yen</string>
+    <string name="currency_QAR">Qatari Riyal</string>
+    <string name="currency_KWD">Kuwaiti Dinar</string>
+    <string name="currency_BHD">Bahraini Dinar</string>
+    <string name="currency_OMR">Omani Rial</string>
+    <string name="currency_MAD">Moroccan Dirham</string>
+    <string name="currency_DZD">Algerian Dinar</string>
+    <string name="currency_TND">Tunisian Dinar</string>
+    <string name="currency_IQD">Iraqi Dinar</string>
+    <string name="currency_LBP">Lebanese Pound</string>
+    <string name="currency_INR">Indian Rupee</string>
+    <string name="currency_KRW">South Korean Won</string>
+    <string name="currency_SGD">Singapore Dollar</string>
+    <string name="currency_HKD">Hong Kong Dollar</string>
+    <string name="currency_NZD">New Zealand Dollar</string>
+    <string name="currency_SEK">Swedish Krona</string>
+    <string name="currency_NOK">Norwegian Krone</string>
+    <string name="currency_DKK">Danish Krone</string>
+    <string name="currency_PLN">Polish Zloty</string>
+    <string name="currency_BRL">Brazilian Real</string>
+    <string name="currency_MXN">Mexican Peso</string>
+    <string name="currency_ZAR">South African Rand</string>
+    <string name="currency_RUB">Russian Ruble</string>
+</resources>

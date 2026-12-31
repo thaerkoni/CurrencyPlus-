@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Currency Plus</string>
+    <string name="version_label">الإصدار %1$s</string>
+
+    <!-- Navigation Drawer -->
+    <string name="nav_menu_content_desc">فتح قائمة التنقل</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_favorites">العملات المفضلة</string>
+    <string name="nav_history">سجل التحويلات</string>
+    <string name="nav_language">لغة التطبيق</string>
+    <string name="nav_theme">مظهر التطبيق</string>
+    <string name="nav_precision">عدد الخانات العشرية</string>
+    <string name="nav_refresh_interval">تحديث أسعار العملات</string>
+    <string name="nav_time_format">تنسيق الوقت</string>
+    <string name="nav_share_app">مشاركة التطبيق</string>
+    <string name="nav_about">عن التطبيق</string>
+    <string name="navigate_back">رجوع</string>
+
+    <!-- Converter -->
+    <string name="from_label">من</string>
+    <string name="to_label">إلى</string>
+    <string name="refresh_rate">تحديث سعر الصرف</string>
+    <string name="swap_currencies">تبديل العملات</string>
+    <string name="copy_result">نسخ</string>
+    <string name="share_result">مشاركة</string>
+    <string name="save_conversion">حفظ</string>
+    <string name="copied_to_clipboard">تم نسخ نتيجة التحويل</string>
+    <string name="saved_to_history">تم حفظ التحويل في السجل</string>
+    <string name="already_in_history">هذا التحويل محفوظ مسبقاً</string>
+    <string name="current_rate_label">السعر</string>
+    <string name="inverse_rate_label">المعكوس</string>
+    <string name="last_refresh_label">آخر تحديث</string>
+    <string name="market_timestamp_label">توقيت السوق</string>
+    <string name="not_available_yet">—</string>
+    <string name="same_currency_notice">عملة المصدر والوجهة متطابقتان (1:1).</string>
+    <string name="invalid_amount_error">يرجى إدخال قيمة رقمية صحيحة.</string>
+    <string name="amount_too_large_error">القيمة تتجاوز الحد الأقصى المدعوم.</string>
+    <string name="zero_amount_notice">أدخل مبلغاً أكبر من 0 لإجراء التحويل.</string>
+
+    <!-- Status Badges -->
+    <string name="badge_offline">وضع عدم الاتصال</string>
+    <string name="badge_delayed">سعر متأخر</string>
+    <string name="badge_provider_limit">وصول محدود للبيانات</string>
+
+    <!-- Chart -->
+    <string name="chart_title">الرسم البياني التاريخي لسعر الصرف</string>
+    <string name="period_7d">أسبوع</string>
+    <string name="period_1m">شهر</string>
+    <string name="period_3m">3 أشهر</string>
+    <string name="period_1y">سنة</string>
+    <string name="stat_high">الأعلى</string>
+    <string name="stat_low">الأدنى</string>
+    <string name="stat_average">المتوسط</string>
+    <string name="stat_change">التغير</string>
+    <string name="chart_no_data">لا تتوفر بيانات سوق تاريخية لهذه الفترة حالياً.</string>
+    <string name="chart_no_data_sub">لا يقوم تطبيق Currency Plus أبداً بإنشاء أسعار وهمية أو تقديرية.</string>
+    <string name="chart_touch_hint">المس الرسم البياني أو اسحب عليه لعرض التاريخ والسعر الدقيق.</string>
+    <string name="market_closed_note">يتم تجاوز عطلات نهاية الأسبوع وإغلاقات السوق تلقائياً.</string>
+
+    <!-- Currency Picker -->
+    <string name="select_source_currency">اختر عملة المصدر</string>
+    <string name="select_destination_currency">اختر عملة الوجهة</string>
+    <string name="search_currency_hint">ابحث بالاسم (عربي/إنجليزي) أو رمز ISO</string>
+    <string name="section_favorites">المفضلة</string>
+    <string name="section_all_currencies">جميع العملات</string>
+    <string name="no_currencies_found">لا توجد عملات مطابقة لبحثك.</string>
+    <string name="toggle_favorite">إضافة أو إزالة من المفضلة</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_empty_title">لا توجد عملات مفضلة بعد</string>
+    <string name="favorites_empty_subtitle">أضف العملات من شاشة اختيار العملات للوصول السريع إليها.</string>
+    <string name="use_as_source">كمصدر</string>
+    <string name="use_as_destination">كوجهة</string>
+    <string name="remove_favorite">إزالة</string>
+
+    <!-- History Screen -->
+    <string name="history_empty_title">لا توجد تحويلات محفوظة</string>
+    <string name="history_empty_subtitle">قم بحفظ أو نسخ أو مشاركة أي تحويل لإظهاره هنا.</string>
+    <string name="clear_all">مسح الكل</string>
+    <string name="clear_history_title">مسح سجل التحويلات؟</string>
+    <string name="clear_history_message">سيؤدي ذلك إلى حذف جميع سجلات التحويل المحفوظة محلياً نهائياً.</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+    <string name="delete_item">حذف</string>
+    <string name="history_rate_prefix">السعر:</string>
+
+    <!-- Settings Dialogs -->
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="theme_dark">الوضع الداكن</string>
+    <string name="theme_light">الوضع الفاتح</string>
+    <string name="theme_system">حسب إعدادات الجهاز</string>
+    <string name="precision_subtitle">اختر بين 2 و 6 خانات عشرية.</string>
+    <string name="precision_option">%1$d خانات</string>
+    <string name="refresh_5m">كل 5 دقائق</string>
+    <string name="refresh_10m">كل 10 دقائق</string>
+    <string name="refresh_manual">تحديث يدوي فقط</string>
+    <string name="refresh_note">تعمل التحديثات فقط أثناء فتح التطبيق. قد ينشر مزود السوق الأسعار بوتيرة أقل.</string>
+    <string name="time_12h">تنسيق 12 ساعة (ص/م)</string>
+    <string name="time_24h">تنسيق 24 ساعة</string>
+    <string name="close">إغلاق</string>
+
+    <!-- Provider & Error Messages -->
+    <string name="error_no_internet">لا يوجد اتصال بالإنترنت. يتم عرض الأسعار المحفوظة إن توفرت.</string>
+    <string name="error_provider_unavailable">مزود أسعار الصرف غير متاح حالياً.</string>
+    <string name="error_rate_limit">تم الوصول إلى حد الطلبات المسموح به. يرجى الانتظار قليلاً.</string>
+    <string name="error_unsupported_currency">زوج العملات المحدد غير مدعوم من المزود الحالي.</string>
+    <string name="error_timeout">انتهت مهلة الاتصال بالشبكة. تم الاحتفاظ بالبيانات الصالحة السابقة.</string>
+    <string name="error_yahoo_authorization">لا يتوفر وصول مجاني رسمي ومصرح به لواجهة Yahoo Finance لإعادة التوزيع العام. يرجى تهيئة نقطة اتصال مرخصة قبل تفعيل الجلب المباشر. لا يتم عرض أي أسعار وهمية.</string>
+    <string name="no_cached_rates">لا توجد أسعار صرف محفوظة محلياً بعد.</string>
+    <string name="data_source_label">مصدر البيانات</string>
+    <string name="data_source_value">Yahoo Finance (يتطلب وصولاً مصرحاً به)</string>
+
+    <!-- Share -->
+    <string name="share_app_text">جرّب تطبيق Currency Plus — %1$s</string>
+    <string name="share_app_with_link">جرّب تطبيق Currency Plus — %1$s\n%2$s</string>
+    <string name="share_conversion_format">%1$s %2$s = %3$s %4$s\nالسعر: 1 %2$s = %5$s %4$s\n(%6$s)</string>
+    <string name="share_chooser_title">مشاركة عبر</string>
+
+    <!-- About Screen -->
+    <string name="about_description">Currency Plus هو تطبيق عصري واحترافي لتحويل العملات العالمية ومتابعة أسعار الصرف، يوفر رسوماً بيانية تفاعلية لعرض تغيرات أسعار العملات خلال فترات زمنية مختلفة. يجمع التطبيق بين التصميم الفاخر وسهولة الاستخدام وسرعة الأداء، مع إمكانية إجراء التحويلات دون اتصال بالإنترنت باستخدام آخر أسعار الصرف المحفوظة.</string>
+    <string name="about_disclaimer_title">إخلاء مسؤولية مالية</string>
+    <string name="about_disclaimer_body">أسعار الصرف المعروضة لأغراض المعلومات والاسترشاد فقط، وقد تكون بعض الأسعار متأخرة عن السوق. وقد تختلف الأسعار الفعلية لدى البنوك ومكاتب الصرافة.</string>
+    <string name="about_privacy_title">الخصوصية</string>
+    <string name="about_privacy_body">• لا يوجد تسجيل دخول أو حسابات\n• لا يتم جمع بيانات شخصية\n• لا توجد متعقبات إعلانية\n• لا توجد خدمات تحليلات\n• تُحفظ التفضيلات والسجل محلياً على جهازك\n• يُستخدم الاتصال بالإنترنت فقط لجلب أسعار الصرف والبيانات التاريخية</string>
+
+    <!-- Currency Names (Arabic) -->
+    <string name="currency_USD">دولار أمريكي</string>
+    <string name="currency_ILS">شيكل إسرائيلي جديد</string>
+    <string name="currency_EUR">يورو</string>
+    <string name="currency_JOD">دينار أردني</string>
+    <string name="currency_CNY">يوان صيني</string>
+    <string name="currency_GBP">جنيه إسترليني</string>
+    <string name="currency_EGP">جنيه مصري</string>
+    <string name="currency_SAR">ريال سعودي</string>
+    <string name="currency_AED">درهم إماراتي</string>
+    <string name="currency_TRY">ليرة تركية</string>
+    <string name="currency_CHF">فرنك سويسري</string>
+    <string name="currency_CAD">دولار كندي</string>
+    <string name="currency_AUD">دولار أسترالي</string>
+    <string name="currency_JPY">ين ياباني</string>
+    <string name="currency_QAR">ريال قطري</string>
+    <string name="currency_KWD">دينار كويتي</string>
+    <string name="currency_BHD">دينار بحريني</string>
+    <string name="currency_OMR">ريال عماني</string>
+    <string name="currency_MAD">درهم مغربي</string>
+    <string name="currency_DZD">دينار جزائري</string>
+    <string name="currency_TND">دينار تونسي</string>
+    <string name="currency_IQD">دينار عراقي</string>
+    <string name="currency_LBP">ليرة لبنانية</string>
+    <string name="currency_INR">روبية هندية</string>
+    <string name="currency_KRW">وون كوري جنوبي</string>
+    <string name="currency_SGD">دولار سنغافوري</string>
+    <string name="currency_HKD">دولار هونغ كونغ</string>
+    <string name="currency_NZD">دولار نيوزيلندي</string>
+    <string name="currency_SEK">كرونة سويدية</string>
+    <string name="currency_NOK">كرونة نرويجية</string>
+    <string name="currency_DKK">كرونة دنماركية</string>
+    <string name="currency_PLN">زلوتي بولندي</string>
+    <string name="currency_BRL">ريال برازيلي</string>
+    <string name="currency_MXN">بيزو مكسيكي</string>
+    <string name="currency_ZAR">راند جنوب أفريقي</string>
+    <string name="currency_RUB">روبل روسي</string>
+</resources>

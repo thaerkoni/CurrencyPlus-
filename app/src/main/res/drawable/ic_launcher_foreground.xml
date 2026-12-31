@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer refined currency ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A66B"
+        android:strokeWidth="2.8"
+        android:pathData="M54,28 A26,26 0 0,1 78.6,45.5"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A66B"
+        android:strokeWidth="2.8"
+        android:pathData="M54,80 A26,26 0 0,1 29.4,62.5"
+        android:strokeLineCap="round" />
+    <!-- Top exchange arrowhead -->
+    <path
+        android:fillColor="#C9A66B"
+        android:pathData="M79.5,38 L81.8,47.2 L72.4,44.8 Z" />
+    <!-- Bottom exchange arrowhead -->
+    <path
+        android:fillColor="#C9A66B"
+        android:pathData="M28.5,70 L26.2,60.8 L35.6,63.2 Z" />
+    <!-- Stylized Gold Dollar / Currency Symbol -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A66B"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,36 L54,72" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9A66B"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M61.5,44 C61.5,40.5 58.2,39 54,39 C49.5,39 46.5,41.3 46.5,45 C46.5,48.8 49.5,50.5 54,51.8 C58.8,53.2 62,54.8 62,59 C62,63.2 58.5,65.5 54,65.5 C49.2,65.5 46,63.2 46,59.5" />
+    <!-- Subtle Plus accent -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E8D2A6"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M71,29 L77,29 M74,26 L74,32" />
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="royal_midnight_navy">#FF101B30</color>
+    <color name="champagne_gold">#FFC9A66B</color>
+    <color name="dark_card">#FF1B2940</color>
+    <color name="light_background">#FFF8F9FC</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="secondary_text">#FFA7B1C2</color>
+</resources>
